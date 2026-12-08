@@ -23,7 +23,7 @@ I'm Hadi Mohammadi. I did my PhD in natural language processing and explainable 
 
 <!-- issues end -->
 
-Most hours start from a package you install with pip, and the page lists the exact commands for every issue that has them. The packages are MIT licensed and archived with a DOI. The long version of each finding, with the full tables and the caveats, is the post on my site.
+Most hours start from a package you install with pip, and the page lists the exact commands for every issue that has them. The packages are MIT licensed and archived with a DOI. Where a finding has a long version, with the full tables and the caveats, it is the post on my site.
 
 ## The Persian sister
 
